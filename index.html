@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102748">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="华为潮玩店·静安大悦城小红书发稿页，打开随机领取一篇配好图片的开业预告。">
+  <title>华为潮玩店·静安大悦城 发稿页</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="posts.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <p class="brand">华为潮玩店<span>·</span>静安大悦城</p>
+      <h1>开业预告发稿页</h1>
+      <p class="intro">每次打开随机抽取一篇小红书稿件</p>
+    </div>
+  </header>
+  <main class="wrap content" id="post" hidden>
+    <section class="copy-panel" aria-label="稿件文案">
+      <div class="copy-group">
+        <div class="section-heading">
+          <h2 id="title-label">标题</h2>
+          <button type="button" id="copy-title">复制标题</button>
+        </div>
+        <p id="post-title" class="post-title" aria-labelledby="title-label"></p>
+      </div>
+      <div class="copy-group">
+        <div class="section-heading">
+          <h2 id="body-label">正文与话题</h2>
+          <button type="button" id="copy-body">复制正文</button>
+        </div>
+        <div id="post-body" class="post-body" aria-labelledby="body-label"></div>
+      </div>
+    </section>
+    <section class="gallery-panel" aria-labelledby="gallery-label">
+      <h2 id="gallery-label">发布配图</h2>
+      <p class="photo-hint">按顺序上传 · 点开看大图，长按保存</p>
+      <div id="photos" class="photos"></div>
+    </section>
+  </main>
+  <noscript><p class="wrap notice">请在浏览器中开启 JavaScript 后重新打开网页。</p></noscript>
+  <p id="error" class="wrap notice" hidden>稿件暂时加载失败，请刷新页面重试。</p>
+  <p id="copy-status" class="toast" role="status" aria-live="polite"></p>
+  <dialog id="photo-viewer" aria-labelledby="photo-caption">
+    <div class="viewer-heading">
+      <p id="photo-caption">长按图片保存</p>
+      <form method="dialog"><button type="submit" class="close">关闭</button></form>
+    </div>
+    <img id="large-photo" alt="">
+    <a id="save-photo" class="download" download>下载图片</a>
+  </dialog>
+</body>
+</html>
